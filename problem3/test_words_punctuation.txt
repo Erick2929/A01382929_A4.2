@@ -1,0 +1,5 @@
+Hello, world! This is a test.
+"Python" programming: great!
+Test, test, test...
+Hello? World!
+(Python) [programming] {is} fun.
